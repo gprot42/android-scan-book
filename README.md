@@ -42,3 +42,9 @@ choose "New book" or "Delete book". "Delete" in the "Book saved" box removes the
 `./build.sh` runs the tests and writes `scan-book-<version>.apk`. It needs JDK 17 or 21 and Android
 SDK 36. The first build downloads the 40 MB speech model and checks its hash.
 The version comes from `version.md`.
+
+## Licence
+
+[MIT](LICENSE). The app also bundles [Vosk](https://github.com/alphacep/vosk-api) and its
+`vosk-model-small-en-us-0.15` speech model (Apache 2.0), [JNA](https://github.com/java-native-access/jna)
+(Apache 2.0 or LGPL 2.1), and AndroidX and Kotlin libraries (Apache 2.0).
